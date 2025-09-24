@@ -6,6 +6,7 @@
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
+**Gizlilik Politikası:** https://muharremosmantopakkaya.github.io/KelimagicPrivacy/kelimagic.html
 ## ✨ Özellikler
 
 - 🧠 **Akıllı Quiz Sistemi** - Adaptif öğrenme algoritması
@@ -75,7 +76,6 @@ Bu proje [MIT](LICENSE) lisansı altında lisanslanmıştır.
 ## 📞 İletişim
 
 - **Email:** noreply.12tester@gmail.com
-- **Gizlilik Politikası:** https://muharremosmantopakkaya.github.io/KelimagicPrivacy/kelimagic.html
 
 ---
 
