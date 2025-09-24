@@ -75,7 +75,7 @@ Bu proje [MIT](LICENSE) lisansı altında lisanslanmıştır.
 ## 📞 İletişim
 
 - **Email:** noreply.12tester@gmail.com
-- **Gizlilik Politikası:** https://muharremosmantopakkaya.github.io/KelimagicPrivacy/
+- **Gizlilik Politikası:** https://muharremosmantopakkaya.github.io/KelimagicPrivacy/kelimagic.html
 
 ---
 
